@@ -1,0 +1,348 @@
+project_id,wbs,description,unit,quantity,bac,final_cost
+P01,,Survey - Construction,hrs,94.0,23680.0,27030.0
+P01,,QA Testing,item,1.0,14950.0,7650.0
+P01,,Service Locations,,0.0,0.0,1105.0
+P01,,Clearing to Stockpile,m3,2350.0,4482.0,12096.0
+P01,,Disposal offsite - Clearing waste,,14033.0,8832.0,0.0
+P01,,Mulching,,14033.0,7000.0,0.0
+P01,,Strip Topsoil to Stockpile,m3,1151.0,9869.825,17447.0
+P01,,Disposal offsite - topsoil,m3,27.0,353.025,0.0
+P01,,Re-spread topsoil,m3,389.0,5539.36,14500.0
+P01,,Demolition works,item,1.0,29059.425016931356,13911.0
+P01,,Cut to Fill,m3,2848.0,20085.73113573113,49136.0
+P01,,Stockpile to Fill,m3,7508.0,94981.43793034379,164871.0
+P01,,Cut to Spoil,m3,2052.0,33153.15833333333,11630.0
+P01,,Remove & Replace unsuitable,m3,473.0,27999.423164154894,29372.0
+P01,,Subgrade Preparation,m2,22003.0,44898.20126984126,6723.0
+P01,,Place & Compact Gravel,tonne,7995.0,40636.323092648294,91849.0
+P01,,Trim All Layers,m2,18417.0,45346.746666666666,45940.0
+P01,,Sweep & Prime / Primer seal or Seal,m2,14781.0,69649.1045,105958.0
+P01,,Asphalt,tonne,1369.0,392816.9,307649.0
+P01,,Linemarking,item,1.0,12634.337391304347,11724.0
+P01,,Install Road Furniture,each,96.0,16715.500000000004,2865.0
+P01,,In-situ Stabilising,m2,3890.0,42787.121399999996,13280.0
+P01,,Place Kerb & Channel / Inverts,m,1517.0,30932.822120613793,37067.0
+P01,,Form & Place Footpath,m2,1005.0,19964.446498604317,33677.0
+P01,,> 450,m,202.0,10313.807109644516,17495.0
+P01,,Install SW Pits & Chambers,each,24.0,21867.0,25121.0
+P01,,Sewer Sub-contractors,item,1.0,174672.4,139556.0
+P01,,Water Sub-contractor,m,285.0,24123.643199999995,8135.0
+P01,,Install Conduits / pits / rag bolts,m,995.0,65406.52255265615,39338.0
+P01,,Electrical Conduit Sub-contractor,item,1.0,0.0,0.0
+P01,,Electrical Sub-contract works,item,1.0,69827.0,84469.0
+P01,,Landscaping Sub-contractors,m2,3271.0,0.0,7800.0
+P01,,Fencing Sub-contractors,m,1602.0,54957.333999999995,59187.0
+P01,,Hire of Temporary Fencing,,,0.0,
+P01,,Traffic Controllers,hrs,177.0,9194.4,14798.0
+P01,,Hire of Control Devices,week,16.0,16500.0,4339.0
+P01,,Supply & Place Silt fences & protective devices,m,2000.0,19140.030780307803,177.0
+P01,,Supply & install safety devices,item,1.0,12768.0,2806.0
+P01,,Day Works,item,1.0,325.24,424.0
+P01,,Project Management,week,9.0,29792.75,2728.0
+P01,,Project Supervision,week,16.0,38411.1,83151.0
+P01,,Project Facilities,week,16.0,30636.800000000003,16884.0
+P01,,"Project Insurance, Fees & Levies",item,1.0,26060.0,18189.0
+P01,,Small Tools,item,1.0,4224.0,4559.0
+P01,,Site Establishment,item,1.0,13900.0,8228.0
+P01,,De-Establishment & Cleanup,item,1.0,16740.0,3875.0
+P01,C25,25 Mpa,m3,100.7,15804.82560774392,21588.0
+P01,C32,32 Mpa,m3,51.26,9507.215684311837,39263.0
+P01,CKM,Kerb Mix,m3,111.0,25589.698701337624,25054.0
+P01,CSA,Cement Powder ( stabilising),tonne,36.0,332.0,12852.0
+P01,ETC,Conduits,m,1465.0,7656.1375,12317.0
+P01,ETM,"Miscellaneous (rope, glue, plugs etc)",item,1.0,14766.488000000001,9591.0
+P01,ETP,Pits & Lids,each,21.0,17803.8,13861.0
+P01,QM2.1,CBR80,tonne,7995.0,170720.15624999997,120191.0
+P01,QMR,Rock,tonne,9.4,385.40000000000003,
+P01,QMS,Sand,tonne,2200.0,10432.679524220948,50632.0
+P01,RFS,Signs,item,1.0,840.0,4982.0
+P01,RSB,Straight / Bent Bar,m,750.0,1243.6500000000003,0.0
+P01,RSM,Mesh,m2,1009.0,7815.018666666666,2626.0
+P01,SWH,Headwalls,each,4.0,1378.0,0.0
+P01,SWL,"Grates, Frames & Lids",each,13.0,17624.0,17615.0
+P01,SWP,RCP,m,197.6,15635.442399999998,13684.0
+P01,WW,Wet Weather Allowance for labourers for down time,hrs,117.0,380.0,0.0
+P02,,Survey - Construction,hrs,110.0,20350.0,19038.5
+P02,,QA Testing,item,1.0,5460.0,11878.85
+P02,,Strip Topsoil to Stockpile,m3,2500.0,20012.000000000004,8287.17
+P02,,Cut to Fill,m3,22919.0,244936.5155386707,292965.585
+P02,,"Trim unpaved areas - footpaths, batters, drains etc",m2,86600.0,138448.8333333333,105179.34000000001
+P02,,Place & Compact Gravel,tonne,1056.0,6320.128399358004,3632.5
+P02,,InstallLeachate Pipes,m,740.0,14825.0,11473.04
+P02,,Fencing Sub-contractors,m,300.0,2970.0,18430.0
+P02,,Supply & Place Silt fences & protective devices,item,1.0,14238.9998,0.0
+P02,,Supply & Place A64 Protection Geotextile,m2,15960.0,50804.592065383964,48447.01499999999
+P02,,Supply & Place A24 Separation Geotextile,m2,15960.0,27502.99206538396,16222.5
+P02,,Dayworks,,,,7230.0
+P02,,Construct Spillway,item,1.0,1512.5045045045044,1180.15
+P02,,Supply & Install HDPE Liner,m2,3400.0,40831.0,36108.2
+P02,,Supply & Place GCL Liner,m2,16118.0,140573.156809613,141962.25
+P02,,Place Drainage Gravel,tonne,6008.0,30776.014583333334,11791.5
+P02,,High Energy Compaction,m2,20000.0,28424.12,25880.0
+P02,,Project Management,week,7.2,22750.0,1359.33
+P02,,Project Supervision,week,12.0,40200.0,42014.909999999996
+P02,,Project Facilities,week,12.0,15000.0,12881.8
+P02,,"Project Insurance, Fees & Levies",item,1.0,24843.75,6981.2
+P02,,Small Tools,item,1.0,5824.0,614.9000000000001
+P02,,Site Establishment,item,1.0,18995.0,27660.31
+P02,,Site de-Establishment,item,1.0,0.0,2117.6
+P02,,Accommodation,days,84.0,10500.0,4579.8099999999995
+P02,QM2.3,CBR 45,tonne,1056.0,29884.8,14753.119999999999
+P02,QMD40,40mm Drainage Aggregate,tonne,6008.0,166421.25,187089.96000000002
+P02,QMR,Rock,tonne,37.0,21862.5,1741.04
+P02,SPF,Supply HDPE Leachate Pipe,m,740.0,16946.0,23479.5
+P03,,Survey - Construction,hrs,377.0,54760.0,71680.95
+P03,,QA Testing,item,1.0,37361.66666666667,12680.0
+P03,,Service Locations,hrs,20.0,6800.0,4080.0
+P03,,Clearing to Stockpile,m2,16000.0,24842.926126126127,1562.9550000000002
+P03,,Cut to Spoil,m3,802.0,18732.09693817465,3969.3499999999995
+P03,,Remove & Replace unsuitable,m3,153.5,9587.675,4381.225
+P03,,"Trim unpaved areas - footpaths, batters, drains etc",m2,29830.0,22887.0675,13518.27
+P03,,Subgrade Preparation,m2,12535.0,37229.319999999985,213777.52000000005
+P03,,Place & Compact Gravel,m3,4019.0,131637.15013056662,102754.36999999998
+P03,,Trim All Layers,m2,9107.0,75658.8513030303,21913.25
+P03,,Sweep & Prime / Primer seal or Seal,m2,25142.0,217171.383,277417.8060000001
+P03,,Asphalt,tonne,605.0,296792.9945289739,202459.37999999998
+P03,,Linemarking,item,1.0,35476.8,5622.0
+P03,,Install Road Furniture,item,1.0,33024.0,2209.45
+P03,,Insitu Stabilisation of Subgrade (cement/lime),m2,600.0,13641.074412961294,51538.06499999997
+P03,,Place Kerb & Channel / Inverts,m,134.0,6700.0025000000005,4537.241
+P03,,Form & Pour Headwalls,each,11.0,32902.26209528795,18303.345000000005
+P03,,> 450,m,12.2,31756.297167308654,29127.06
+P03,,Install Conduits / pits / rag bolts,m,157.0,12960.463999999998,8890.214999999998
+P03,,Lanscaping Sub-contractors,,29830.0,29981.050000000003,57433.552500000005
+P03,,Traffic Controllers,hrs,1104.0,115916.75314,2466.4249999999997
+P03,,Supply & Place Silt fences & protective devices,each,40.0,4542.666666666667,23785.751000000004
+P03,,Place Box Culverts,m,59.48,8767.499999999998,0.0
+P03,,Project Management,weeks,10.0,32400.0,5950.0
+P03,,Project Supervision,weeks,16.0,53600.0,65379.84999999997
+P03,,Project Facilities,weeks,16.0,24500.0,8814.25
+P03,,"Project Insurance, Fees & Levies",item,1.0,25000.0,1203.8600000000001
+P03,,Small Tools,item,1.0,5824.0,9544.939999999997
+P03,,Site Establishment,item,1.0,19585.0,45323.63900000004
+P03,,De-Establishment & Cleanup,item,1.0,5040.0,530.25
+P03,,Accommodation,days,254.0,31750.17182130584,24904.43
+P03,C20,C20  20MPA,m3,10.0,0.0,2513.5
+P03,C32,32 Mpa,m3,4.0,1236.0,6886.8
+P03,C40,40 MPa Concrete,m3,50.0,19981.041313342575,7571.200000000001
+P03,CKM,Kerb Mix,m3,14.4,4452.257732258064,2177.4
+P03,CSA,Cement Powder (Stabilising),tonne,50.0,19915.279661118642,20711.157000000003
+P03,CSS,Stabilised Sand,m3,245.0,0.0,6711.320000000001
+P03,ETC,Conduits,m,157.0,3521.4874999999997,5070.29
+P03,ETP,Pits & Lids,each,4.0,3120.0,3525.0
+P03,QM2.3,CBR45,tonne,4019.0,-144410.785425,36883.2
+P03,QMR,Rock,tonne,354.0,12390.0,6005.268
+P03,QMS,Sand,tonne,147.81,4061.304995611556,1428.3
+P03,RSM,Mesh,tonne,2.71,5959.838803287963,2909.52
+P03,SWC,RCBC,m,59.48,39512.1568,20610.0
+P03,SWP,RCP,m,12.2,6677.445934800001,10500.25
+P04,,QA Testing,item,0.0,0.0,4750.0
+P04,,Purchase Water - IRC,item,0.0,0.0,420.0
+P04,,Sweep & Prime / Primer seal or Seal,m2,26280.0,90032.61488928892,118730.0
+P04,,Insitu Stabilisation,m2,26280.0,438808.95731323137,223782.0
+P04,,Dayworks - Cleaning Drains,day,27.5,44650.0,92723.0
+P04,,Project Supervision,day,53.0,42021.91219121912,93792.0
+P04,,Small Tools,item,0.0,0.0,5698.0
+P04,,Site Relocations (Along Road),month,0.0,0.0,39399.0
+P04,,Accommodation,nights,580.0,60252.61026102611,67367.0
+P04,CSA,Cement Powder (Stabilising),tonne,335.0,118527.57,109135.0
+P04,QM2.3,Road Base,tonne,178.0,5375.0,3838.0
+P04,QMR,Sealing Aggregate (10/7),tonne,1290.0,6700.0,52649.0
+P05,,Survey - Construction,hrs,124.0,22940.0,23188.920000000002
+P05,,QA Testing,item,1.0,33460.0,5728.34
+P05,,Service Locations,hrs,18.0,4455.0,857.5
+P05,,Disposal offsite - Clearing waste,item,1.0,20750.0,13933.58
+P05,,Strip Topsoil to Stockpile,m3,720.0,7979.770777077707,72746.43
+P05,,Demolition works,item,1.0,15900.0,5217.475
+P05,,Cut to Spoil,m3,2265.0,62682.62486995332,43727.489650000025
+P05,,Place General Fill,m3,410.0,6310.531053105312,0.0
+P05,,Subgrade Preparation,m2,11813.0,13464.0,26831.6
+P05,,Place & Compact Gravel,tonne,8796.0,128112.86317732719,159414.4699999999
+P05,,Trim All Layers,m2,23626.0,10504.963555555556,7087.515
+P05,,Sweep & Prime / Primer seal or Seal,m2,20421.0,145692.19308,131081.82
+P05,,Asphalt,tonne,195.0,58305.0,80088.974
+P05,,Linemarking,item,1.0,8808.0,2580.0
+P05,,Install Road Furniture,item,1.0,11229.5,6897.400000000002
+P05,,Insitu Stabilisation of Subgrade,m2,1893.0,30573.15550622469,47892.13000000002
+P05,,Place Kerb & Channel / Inverts,m,418.0,23438.71,30901.95
+P05,,Form & Pour Headwalls,m3,35.0,21000.0,6696.985000000001
+P05,,Form & Place Footpath,m2,517.0,15824.810860000003,11570.0
+P05,,Saw Cutting/Joint sealing,m,83.0,3526.0,4008.49
+P05,,> 450,m,102.48,41052.64432989691,34010.799999999996
+P05,,Supply & Place Subsoil Drainage,m,1780.0,63795.6597659766,19291.025000000005
+P05,,Water Sub-Contractor,item,1.0,13500.0,13840.0
+P05,,Landscaping Sub-contractors,m2,10200.0,27489.0,0.0
+P05,,Traffic Controllers,hrs,933.0,27953.545454545456,21548.605000000007
+P05,,Supply & Place Silt fences,m,560.0,16000.0,0.0
+P05,,Supply & Place Box Culverts,m,214.0,64479.51374570447,59053.17020000001
+P05,,Supply Base Slabs,m3,57.0,9379.800000000001,11490.0
+P05,,Project Supervision,week,26.0,55235.0,49348.49949999999
+P05,,Project Facilities,week,13.0,16250.0,11252.710000000003
+P05,,"Project Insurance, Fees & Levies",item,1.0,25500.0,5722.72
+P05,,small tools,item,1.0,0.0,5849.178
+P05,,Site Establishment,item,1.0,13800.0,10703.960000000003
+P05,C25,25 Mpa,m3,100.0,16421.228381250003,3904.88
+P05,C32,32 Mpa,m3,120.0,26112.3192,46335.41999999999
+P05,CKM,Kerb Mix,m3,43.0,8427.724806201551,5390.78
+P05,CSA,Cement Powder (Stabilising),tonne,34.0,22220.8224,12410.0
+P05,QMS,Sand,m3,455.0,11300.576838116336,4651.945420000001
+P05,RSM,Mesh,m2,1032.0,10988.854660000003,15444.99
+P05,SWC,RCBC,each,2.0,6535.0,920.0
+P05,SWH,Headwalls,each,2.0,1250.0,1141.81
+P05,SWP,RCP,each,2.0,49.39199999999954,5576.5
+P06,,Survey - Construction,hr,135.0,32775.0,44729.58
+P06,,Survey - As Constructed,hr,172.0,23900.0,18263.07
+P06,,QA Testing,item,1.0,25425.0,27869.52
+P06,,Service Locations,hr,0.0,0.0,4054.9
+P06,,Disposal offsite - Clearing waste,item,1.0,3115.0,2535.32
+P06,,Re-spread topsoil,m3,240.0,9148.261356135614,25138.26999999999
+P06,,Demolition works,item,1.0,78845.10764946765,12448.88
+P06,,Stockpile to Fill,m3,0.0,0.0,193.5
+P06,,Cut to Spoil,m3,7825.0,129418.15,308767.9830000002
+P06,,Remove & Replace unsuitable,m3,2605.0,138016.51749999996,215667.31699999992
+P06,,Subgrade Preparation,m2,12767.0,23173.54962323703,4390.425
+P06,,Place & Compact Gravel,tonne,11525.0,282664.28756175045,382852.62550000066
+P06,,Trim All Layers,m2,15532.0,39993.78932163867,86275.34799999995
+P06,,Sweep & Prime / Primer seal or Seal,m2,12767.0,152157.33749999997,274290.025
+P06,,Asphalt,tonne,1335.3,374978.967,261664.12900000004
+P06,,Linemarking,item,1.0,20487.654320987655,4773.75
+P06,,Install Road Furniture,item,1.0,8210.0,2520.95
+P06,,Insitu Stabilisation,m2,3335.0,47402.512153774485,46094.08
+P06,,Place Kerb & Channel / Inverts,m,2278.0,104574.57999999999,86929.58430000005
+P06,,Form & Pour Headwalls,m3,5.63,5599.75,13301.4
+P06,,Form & Place Footpath,m2,1069.0,11417.789028571427,55980.8
+P06,,Saw Cutting,m,300.0,3000.0,8705.77
+P06,,> 450,m,66.6,29529.982991569006,19984.00500000001
+P06,,Install SW Pits & Chambers,each,19.0,73110.0,16398.015
+P06,,SW Sub-Contract Works,item,1.0,17380.0,41911.81
+P06,,Supply & Place Subsoil Drainage,m,2803.0,113589.21501350132,58724.450000000055
+P06,,Water Sub-contractor,item,1.0,282302.4,287637.5
+P06,,Electrical & Telecom,item,0.0,0.0,110.0
+P06,,Landscaping Sub-contractors,item,0.0,0.0,350.0
+P06,,Landscaping Sub-contractors,m2,3005.0,14478.475,5977.08
+P06,,Traffic Controllers,hr,2217.0,195102.96000000002,38275.73
+P06,,Supply & Place Silt fences,m,11050.0,55250.0,4825.8200000000015
+P06,,Place Box Culverts,m,202.4,44837.16666666666,65321.65000000001
+P06,,Supply Base Slabs,item,0.0,0.0,570.0
+P06,,Non Conformance,item,0.0,0.0,13650.62
+P06,,Protective Work,item,0.0,0.0,1500.0
+P06,,Place Stone / Rock,tonne,1885.0,29725.0,31753.728
+P06,,Supply & Place Geofabrics,m2,40080.0,147054.81140401002,129487.45999999999
+P06,,Project Management,week,42.0,80857.5,658.0
+P06,,Project Supervision,week,42.0,120282.22222222222,150862.33041000064
+P06,,Project Facilities,week,42.0,52500.0,14376.32
+P06,,"Project Insurance, Fees & Levies",item,1.0,32500.0,29769.099999999988
+P06,,Small Tools,item,0.0,0.0,13752.069000000007
+P06,,Site Establishment / disestablishment,item,1.0,18700.0,14352.61
+P06,,Safety Work wear,item,0.0,0.0,413.73
+P06,,Accommodation,item,0.0,0.0,2626.9
+P06,,Wet Weather Stand Down,hr,0.0,0.0,13752.764999999989
+P06,,Maintenance,item,0.0,0.0,925.02
+P06,C20,20 Mpa,m3,0.0,0.0,372.81
+P06,C25,25 Mpa,m3,50.0,25033.571,12777.37
+P06,C32,32 Mpa,m3,415.6,32767.072000000004,59600.367999999995
+P06,C40,40 Mpa,m3,0.0,0.0,1518.6200000000001
+P06,CKM,Concrete - Keb Mix,m3,275.0,53069.024139534886,21753.955
+P06,CSA,Cement Powder,tonne,40.0,30143.130000000005,14398.4665
+P06,CSS,Stabilised Sand,m3,6.0,0.0,4110.9400000000005
+P06,QMR,Rock,tonne,1885.0,69229.03,68183.89360000001
+P06,QMS,Sand,tonne,996.0,15119.56,13323.907379999999
+P06,RFS,Signs,each,1.0,4620.0,959.07
+P06,RSM,Mesh,m2,1339.2,13862.600044444445,14373.948
+P06,SWC,RCBC,m,202.4,68168.088,67270.0
+P06,SWL,"Grates, Frames & Lids",each,19.0,3000.0,8583.04
+P06,SWP,RCP,m,67.86,32433.92,10551.499
+P06,SWPC,Pre-cast Pit Tops / backstones,each,19.0,25742.699999999997,13460.0
+P06,WMF,Watermain Fittings,item,0.0,0.0,134.4
+P17,,Survey - Construction,hrs,100.0,15945.0,8207.5
+P17,,Survey - As Constructed,item,46.0,7390.0,21901.0
+P17,,QA Testing,item,1.0,28731.0,9470.380000000001
+P17,,Service Locations,item,1.0,1998.0,0.0
+P17,,Demolition works,item,0.0,0.0,1682.9
+P17,,Stockpile to Fill,cum,677.0,10200.133333333335,14016.515
+P17,,Cut to Spoil,cum,0.0,1320.4158082037834,11469.48
+P17,,Cut to Stockpile,cum,1000.0,10548.387096774193,36701.549999999996
+P17,,Cut to Fill,cum,0.0,0.0,220.0
+P17,,"Trim unpaved areas - footpaths, batters, drains etc",sqm,9000.0,9925.714285714286,10847.274999999998
+P17,,Subgrade Preparation,sqm,380.0,3690.222222222222,12355.114999999996
+P17,,Place & Compact Gravel,tonne,842.4,9049.191457886775,23084.962499999998
+P17,,Trim All Layers,sqm,2339.0,8139.98954248366,21526.71000000001
+P17,,Sweep & Prime / Primer seal or Seal,sqm,955.0,17548.125,6539.3899999999985
+P17,,Asphalt,tonne,88.0,39160.0,34904.45999999999
+P17,,Place Kerb & Channel / Inverts,m,443.0,16834.0,14639.324
+P17,,Form & Pour Headwalls,cum,1.0,1900.0,532.5
+P17,,Form & Place Footpath,sqm,466.1,24991.501999999997,38225.27750000001
+P17,,> 450,m,405.2,18720.24,16600.83
+P17,,525 > 750,m,102.4,4730.88,10332.59
+P17,,Install SW Pits & Chambers,each,1.0,35388.0,6064.854999999999
+P17,,SW Sub-contractors,each,11.0,6500.0,22752.36
+P17,,Supply & Place Subsoil Drainage,m,1017.0,40568.43773687693,17562.979999999996
+P17,,Sewer Sub-contractors,item,16.0,69867.9,85835.88
+P17,,Water Sub-contractor,item,27.0,107885.13,93624.379
+P17,,Install Conduits / pits / rag bolts,m,456.0,34461.23547009936,57698.310500000014
+P17,,Electrical Sub-contract works,item,6.0,101320.0,91724.15999999999
+P17,,Landscaping Sub-contractors,item,1.0,405473.27,343303.69
+P17,,Supply & Installation of Street Furniture,item,1.0,119853.08448225286,109537.70000000001
+P17,,Fencing Sub-contractors,item,1.0,21670.0,18080.5
+P17,,Retaining Walls sub-contractors,sqm,677.0,349020.0103011586,322580.15615
+P17,,Form & Pour Retaining Wall Footings,m,577.0,54137.20538720539,62335.54000000005
+P17,,Supply & Place Silt fences & protective devices,m,0.0,0.0,3567.8950000000004
+P17,,Supply & Install safety devices,item,0.0,0.0,875.0
+P17,,Supply & Place Geo-fabric,sqm,2600.0,5804.952878946762,76.9
+P17,,Project Management,week,14.0,61200.0,28040.875
+P17,,Project Supervision,week,16.0,66320.0,111790.39000000004
+P17,,Project Facilities,week,16.0,12800.0,12252.43
+P17,,"Project Insurance, Fees & Levies",item,1.0,23700.0,9907.839999999998
+P17,,Small Tools,item,1.0,5000.0,3960.3700000000003
+P17,,Miscellaneous Items - Project Contingency,item,1.0,0.0,24005.002200000003
+P17,,De-Establishment & Cleanup,item,0.0,0.0,8179.134999999998
+P17,,Wet Weather (Labour),hrs,0.0,0.0,5482.789999999999
+P17,,Training,hrs,0.0,0.0,207.49999999999997
+P17,,Site Administration,hrs,600.0,28800.0,40631.389999999985
+P17,C20,20 MPa Concrete,cum,235.0,46527.59458521347,33134.0
+P17,C25,25 Mpa,cum,24.871,6884.608755912441,33596.0
+P17,C32,32 Mpa,cum,11.0,1980.0,1359.2
+P17,CKM,Kerb Mix,cum,31.544,6371.054697286013,5311.0
+P17,E32,Exposed Aggregate Concrete,cum,44.88,14001.495886312641,13939.0
+P17,ETC,Conduits,m,1170.0,6278.587629569455,8596.693999999996
+P17,ETM,"Miscellaneous (rope, glue, plugs etc)",item,6.0,15822.945,12952.310000000001
+P17,ETP,Pits & Lids,each,23.0,29400.0,1580.0
+P17,QMR,Supply & Deliver Rock - Retaining Walls,tonne,800.0,42835.86892919836,46148.085368000015
+P17,QMS,Sand,tonne,687.161,6947.89169508305,22283.178507
+P17,RSB,Straight / Bent Bar,tonne,6.892604458683754,21441.0,7224.56
+P17,SWL,"Grates, Frames & Lids",each,10.0,2500.0,5034.0
+P17,SWP,RCP,m,507.6,42802.166,11450.18
+P17,SWPC,Pre-cast Pits,each,2.0,26170.0,29445.0
+P18,,Survey - Construction,hr,,33305.5,36667.299999999996
+P18,,QA Testing,Item,,0.0,4536.0
+P18,,GPS Hire,Weeks,,8000.0,12966.0
+P18,,Demolition,Item,,7626.226350946799,0.0
+P18,,Cut to Spoil,m3,,236016.49111111113,359268.44000000035
+P18,,Remove & Replace unsuitable,m3,,162992.62595679157,36487.555
+P18,,Subgrade Preparation,m2,,131922.97909325117,3483.915
+P18,,Place & Compact Gravel (CBR80),Tonne,,408944.87001544505,112261.32000000008
+P18,,Trim All Layers,m2,,64324.16931216932,31078.21500000001
+P18,,Sweep & Prime / Primer seal or Seal,m2,,430929.69264423073,358171.69800000003
+P18,,Asphalt (Cold MIx),Tonne,,25937.5,500.6
+P18,,Line Marking & Signs,Item,,6094.0,3719.88
+P18,,525 > 750,m,,2200.0,12781.13
+P18,,SW >450,Item,,4246.938530734633,0.0
+P18,,SW<525,Item,,8332.28570233335,0.0
+P18,,Clean & Trim Table Drains,m3,,53447.8921875,11515.392499999998
+P18,,Traffic Controllers,hr,,117220.26700172765,82094.65999999999
+P18,,Supply & Place Silt fences & protective devices,Item,,14800.0,3294.9199999999996
+P18,,Place Protection Rock,m3,,6471.6,0.0
+P18,,Supply & Place Geofabrics,m2,,26373.600000000002,37594.32249999999
+P18,,Deliver Road Base Gravel,tonne,,307979.05742548255,187160.79500000007
+P18,,Project Management,Weeks,,48000.0,123128.13
+P18,,Project Supervision,Weeks,,49740.0,64840.5
+P18,,Project Facilities,Weeks,,16345.0,30417.646999999997
+P18,,"Project Insurance, Fees & Levies",Item,,18750.0,12162.089999999998
+P18,,Small Tools,Item,,5000.0,3413.099999999999
+P18,,Site Establishment,Item,,17154.0,43545.1542
+P18,,De-Establishment & Cleanup,Item,,18000.0,21497.045000000002
+P18,,Accommodation,Night,,67260.0,44449.29999999999
+P18,,Site Administration,Hr,,33600.0,68350.72899999995
+P18,QMR,Supply Rock,Tonne,,9595.75,0.0
+P18,QMS,Sand,Tonne,,151.2,862.1
+P18,SWP,Supply Stormwater Pipe,m,,4027.848,0.0
