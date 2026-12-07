@@ -1,0 +1,9 @@
+project_id,project_name,bac,final_cost,first_month,last_month,months_observed,series_source
+P01,Airport car park,1953141.4284970625,1890995.0,2011-04-01,2011-11-01,8,workbook_totals
+P02,Landfill cell,1161213.1570995809,1084980.08,2011-04-01,2011-07-01,4,workbook_totals
+P03,Regional bypass road,1433245.2003124875,1429262.6045,2011-10-01,2012-06-01,9,workbook_totals
+P04,Regional arterial pavement repairs,806368.6646547655,813335.0,2011-05-01,2012-09-01,8,workbook_totals
+P05,Semi-urban road reconstruction,1122698.204460935,1021520.09177,2011-09-01,2012-11-01,15,workbook_totals
+P06,Urban road reconstruction,3194691.681497511,3156786.226690001,2011-10-01,2012-11-01,14,workbook_totals
+P17,Marina subdivision,2108484.2201817334,2045983.980725,2014-04-01,2015-05-01,14,workbook_totals
+P18,Rural road repairs,2344789.493331725,1706247.9382000007,2014-09-01,2015-03-01,7,workbook_totals
