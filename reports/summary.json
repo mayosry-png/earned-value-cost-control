@@ -1,0 +1,22 @@
+{
+  "projects": 8,
+  "bac_total": 14124632.0500358,
+  "final_cost_total": 13242198.434885,
+  "overrun_total": -882433.6151508,
+  "overrun_pct": -0.06247480373469717,
+  "projects_over_budget": 2,
+  "largest_overrun_pct": 0.015199856533575579,
+  "largest_underrun_pct": -0.2723236166605372,
+  "bac_min": 806368.6646547655,
+  "bac_max": 3194691.681497511,
+  "portfolio_cpi": 1.0666379996863764,
+  "best_rule": "atypical",
+  "best_rule_mape": 0.05666784183981763,
+  "best_rule_bias": 0.038198727125382796,
+  "best_rule_n": 61,
+  "worst_rule": "composite",
+  "worst_rule_mape": 0.17414255508454962,
+  "scored_project_months": 61,
+  "scored_forecasts": 305,
+  "median_band_width_midproject": 0.12206631395927407
+}
